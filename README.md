@@ -56,7 +56,7 @@ MERN stack foundation, Redux state management, Tailwind CSS for responsive desig
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/thesakshijaiswal/be-commerce.git
+git clone https://github.com/Spark0914724/be-ecommerce.git
 cd be-commerce
 ```
 
